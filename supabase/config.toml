@@ -1,0 +1,24 @@
+project_id = "selection-mobile-world"
+
+[db]
+major_version = 17
+
+[auth]
+enabled = true
+site_url = "http://localhost:5174"
+enable_signup = false
+enable_anonymous_sign_ins = false
+minimum_password_length = 8
+
+[auth.email]
+enable_signup = false
+enable_confirmations = true
+
+[auth.sms]
+enable_signup = false
+
+[functions.register-staff]
+verify_jwt = false
+
+[functions.reset-staff-password]
+verify_jwt = false
