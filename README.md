@@ -1,6 +1,8 @@
-# Selection Mobile World
+# SMW_WAREHOUSE
 
-Mobile-first cover inventory for the shop owner and staff. React, TypeScript, Vite and Tailwind run the website. A dedicated Supabase project handles sign-in, stock, history and live updates. Cloudflare Pages hosts the website.
+Mobile-first phone cover inventory for Selection Mobile World. Search compatible models, track stock across all the boxes, and manage owner and staff access, stock history, and CSV imports and exports. Built with React, TypeScript, and Supabase.
+
+The frontend uses Vite and Tailwind CSS and is ready for Cloudflare Pages. Supabase provides sign-in, stock records, and live updates.
 
 ## Open the sample website from CMD
 
